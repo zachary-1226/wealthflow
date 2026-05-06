@@ -1,0 +1,12 @@
+# 忽略本地虚拟环境和缓存文件，但保留隐藏的 .git 文件夹
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.coverage
+htmlcov/
+.env
